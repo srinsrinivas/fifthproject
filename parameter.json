@@ -1,0 +1,57 @@
+{
+  "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentParameters.json#",
+  "contentVersion": "1.0.0.0",
+  "parameters": {
+    "location": {
+      "value": ""
+    },
+    "locationOpenAI": {
+      "value": ""
+    },
+    "environment": {
+      "value": ""
+    },
+    "resourceGroupName": {
+      "value": ""
+    },
+    "sequenceNumber": {
+      "value": ""
+    },
+    "projectName": {
+      "value": ""
+    },
+    "tags": {
+      "value": {
+        "Owner": ""
+      }
+    },
+    "sqlAdminPswd": {
+      "value": ""
+    },
+    "useCase_Purchase": {
+      "value": true
+    },
+    "useCase_Transcripts": {
+      "value": true
+    },
+    "deploy_ACR": {
+      "value": false
+    },
+    "openAiDeployments": {
+      "value": [
+        {
+          "name": "gpt35turbo",
+          "model": {
+            "format": "OpenAI",
+            "name": "gpt-35-turbo",
+            "version": "0301"
+          },
+          "sku": {
+            "name": "Standard",
+            "capacity": 1
+          }
+        }
+      ]
+    }
+  }
+}
